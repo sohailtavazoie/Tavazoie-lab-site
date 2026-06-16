@@ -1,0 +1,181 @@
+---
+title: "Tavazoie Lab"
+pagetitle: "Tavazoie Lab — Systems Cancer Biology at The Rockefeller University"
+description: "We study the biology of cancer metastasis to develop therapies that prevent and treat it."
+page-layout: full
+toc: false
+include-in-header:
+  - text: |
+      <meta property="og:image" content="https://www.tavazoie-lab.org/images/og-image.jpg">
+---
+
+::: {.hero}
+::: {}
+[Laboratory of Systems Cancer Biology]{.eyebrow}
+
+# Decoding the biology of [metastasis]{style="font-style:italic; color:#8a1c1c; font-weight:300;"} to cure cancer where it kills.
+
+::: {.hero-lead}
+We work across molecular, cellular, organismal, and clinical scales to discover the regulators of metastatic disease — and to translate that biology into therapies that prevent and treat it. Our discoveries have advanced two first-in-class therapeutics into clinical trials — demonstrating proof-of-concept efficacy for targeting the biology of metastatic disease. Our studies of cancer have also uncovered basic insights into gene regulation and are revealing unexpected molecular links between metastasis, Alzheimer's disease, and infectious disease.
+:::
+
+::: {.hero-ctas}
+[Explore the research](research.qmd){.cta-primary}
+[Join the lab](join.qmd){.cta-secondary}
+:::
+:::
+
+::: {.hero-figure}
+![](images/hero-research.png){fig-alt="Disseminated cancer cells in lung parenchyma"}
+:::
+:::
+
+::: {.highlights}
+::: {.highlights-head}
+## Recent
+[All news →](news.qmd)
+:::
+
+::: {.highlights-grid}
+::: {.highlight-item}
+::: {.highlight-date}
+Jan 2026 — Alumni
+:::
+### [Veena Padmanaban launches her independent lab at Johns Hopkins]{.highlight-title}
+::: {.highlight-venue}
+Lab News · Johns Hopkins University
+:::
+:::
+
+::: {.highlight-item}
+::: {.highlight-date}
+Jun 2025 — Recognition
+:::
+### [Wenbin Mei graduates and is named a Damon Runyon Postdoctoral Fellow]{.highlight-title}
+::: {.highlight-venue}
+Lab News · Damon Runyon Cancer Research Foundation
+:::
+:::
+
+::: {.highlight-item}
+::: {.highlight-date}
+May 2025 — Recognition
+:::
+### [Veena Padmanaban wins the Blavatnik Regional Award and Rockefeller Breakthrough Prize]{.highlight-title}
+::: {.highlight-venue}
+Honor · Blavatnik Family Foundation
+:::
+:::
+:::
+:::
+
+::: {.section-head}
+[Research Themes]{.eyebrow}
+
+## Four directions, one question: what makes a cancer cell metastasize?
+
+Our work spans hereditary metastasis genetics, therapeutic development, non-canonical gene regulation by transfer RNAs, and a newly recognized axis of neural control over cancer progression.
+:::
+
+::: {.area-grid}
+::: {.area}
+::: {.area-number}
+01 / Genetics
+:::
+### The hereditary genetic basis of metastasis
+
+We identified the first inherited variants that shape whether a primary tumor becomes metastatic, and we are mapping the molecular and cellular mechanisms by which these germline factors act within the metastatic niche.
+
+[Read more →](research.qmd#genetics)
+:::
+
+::: {.area}
+::: {.area-number}
+02 / Therapeutics
+:::
+### Anti-metastatic drugs, bench to clinic
+
+Our discoveries have driven small-molecule and antibody programs through biotech collaborators into human trials, with proof-of-concept established in advanced refractory cancers. We are building combination regimens designed to be curative.
+
+[Read more →](research.qmd#therapeutics)
+:::
+
+::: {.area}
+::: {.area-number}
+03 / RNA Biology
+:::
+### tRNA regulation of gene expression
+
+We discovered that specific tRNAs are dynamically modulated during metastatic progression, enabling selective translation of pro-metastatic genes — overturning the view of tRNAs as static adaptors and revealing diet as a regulator of this axis.
+
+[Read more →](research.qmd#trna)
+:::
+
+::: {.area}
+::: {.area-number}
+04 / Neuroscience
+:::
+### The nervous system as a regulator of cancer
+
+Breast tumors recruit and activate sensory neurons, and the resulting neuropeptide release drives invasion and metastatic growth. We are dissecting how cancer cells hijack neural circuits across tumor types.
+
+[Read more →](research.qmd#neuroscience)
+:::
+:::
+
+::: {.translation}
+::: {.translation-inner}
+::: {.translation-visual}
+![](images/translation-graphic.png){fig-alt="Discovery to drug to patient pipeline"}
+:::
+
+::: {}
+[Translation]{.eyebrow}
+
+## From discovery to [patients]{style="font-style:italic; color:#8a1c1c;"} — in our lifetime.
+
+Most cancer biology never reaches a clinic. Our discovery program is intentionally coupled to a translational engine: targets identified at the bench are advanced into clinical candidates through our biotech collaborators, where two lab-derived programs have demonstrated proof-of-concept in advanced refractory cancers.
+
+::: {.translation-stats}
+::: {}
+::: {.stat-num}
+2
+:::
+::: {.stat-label}
+Programs advanced to human trials testing
+:::
+:::
+
+::: {}
+::: {.stat-num}
+4
+:::
+::: {.stat-label}
+Therapeutic targets in development
+:::
+:::
+
+::: {}
+::: {.stat-num}
+15+
+:::
+::: {.stat-label}
+Trainees in independent positions
+:::
+:::
+:::
+:::
+:::
+:::
+
+::: {.join}
+::: {.join-head}
+## Work on the hardest [question]{style="font-style:italic; color:#8a1c1c;"} in cancer.
+:::
+
+::: {.join-body}
+We're recruiting postdocs and rotation students with strong backgrounds in molecular biology, cancer biology, computational biology, neuroscience, and chemistry. We train scientists to ask big questions and build the tools to answer them.
+
+[See open positions](join.qmd){.cta-primary}
+:::
+:::

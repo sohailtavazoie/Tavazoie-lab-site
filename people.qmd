@@ -1,0 +1,282 @@
+---
+title: "People"
+pagetitle: "People — Tavazoie Lab"
+page-layout: full
+toc: false
+---
+
+::: {.research-hero}
+::: {.research-hero-text}
+[People]{.eyebrow}
+
+# The lab.
+
+Our group is a mix of postdocs, graduate students, physician-scientists, and staff drawn from across the world. We care about scientific passion, intellectual honesty, and looking out for each other.
+:::
+
+::: {.research-hero-figure}
+![](images/people-hero.png){fig-alt="People overview graphic"}
+:::
+:::
+
+## {.member-section-header}
+Postdoctoral Fellows
+
+::: {.member-grid}
+::: {.member-card}
+::: {.member-photo}
+![](images/people/king.jpg){fig-alt="King Faisal Yambire"}
+:::
+### King Faisal Yambire, PhD
+::: {.member-role}
+Postdoctoral Associate
+:::
+::: {.member-bio}
+King grew up in Ghana, earned his undergraduate degree from the University of Ghana, and completed his PhD in Neuroscience at the University of Göttingen, where he studied lysosome–mitochondria signaling. He joined the lab in 2020.
+:::
+::: {.member-project}
+Currently studying the role of mitochondria in immune regulation and cancer.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/mar.jpg){fig-alt="Maria del Mar Rigual Abolafio"}
+:::
+### Maria del Mar Rigual Abolafio, PhD
+::: {.member-role}
+Postdoctoral Associate
+:::
+::: {.member-bio}
+Mar is from Spain and received her undergraduate degree from the University of Sevilla. She completed her PhD with Nabil Djouder at the Spanish National Research Center (CNIO), focusing on mechanisms of liver regeneration. She joined the lab in 2026.
+:::
+::: {.member-project}
+Currently investigating the biological processes that drive liver metastasis and identifying potential therapeutic targets.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/ross.jpg){fig-alt="Ross Webber"}
+:::
+### Ross Webber, MD PhD
+::: {.member-role}
+Physician-Scientist · Holman Track
+:::
+::: {.member-bio}
+Ross is from Westchester, NY. He earned his BA from Penn, his PhD with Kivanc Birsoy at Rockefeller (compartmentalized organellar metabolism), and his MD at Weill Cornell. He is training in radiation oncology at MSKCC and conducting research in the lab through the Holman Physician Scientist Track.
+:::
+::: {.member-project}
+Currently exploring how ApoE modulates cellular function in health and disease.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/mai.jpg){fig-alt="Mai Takahashi"}
+:::
+### Mai Takahashi, MD MPH
+::: {.member-role}
+Postdoctoral Associate
+:::
+::: {.member-bio}
+Mai grew up in Chiba, Japan and attended medical school there. She earned her MPH at Harvard School of Public Health and completed internal medicine training at Mount Sinai Beth Israel, with prior clinical research in head and neck cancer. She joined the lab in 2022.
+:::
+::: {.member-project}
+Currently studying cancer metastasis mechanisms and exploring therapeutic targets.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/q.jpg){fig-alt="Qiushuang Wu"}
+:::
+### Qiushuang (Q) Wu, PhD
+::: {.member-role}
+Postdoctoral Fellow
+:::
+::: {.member-bio}
+Q grew up in China and received her undergraduate degree from Wuhan University. She completed her PhD with Ariel Bazzini at the Stowers Institute studying ribosome-mediated regulation of mRNA decay and translation. She joined the lab in 2022.
+:::
+::: {.member-project}
+Currently applying post-transcriptional regulation approaches to cancer biology.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/neil.jpg){fig-alt="Neil Neumann"}
+:::
+### Neil Neumann, MD PhD
+::: {.member-role}
+Postdoctoral Associate
+:::
+::: {.member-bio}
+Neil grew up in Des Moines, Iowa. He earned his BA in Biophysics at Johns Hopkins, then his MD/PhD at JHU School of Medicine with Andrew Ewald, using 3D organoid imaging and mechanical modeling to study breast ductal organogenesis and metastasis.
+:::
+::: {.member-project}
+Currently studying how heat shock pathway deregulation impacts melanoma metastasis.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/jess.jpg){fig-alt="Jess Posada"}
+:::
+### Jess Posada, MD
+::: {.member-role}
+Postdoctoral Associate
+:::
+::: {.member-bio}
+Jess is from San Francisco. She earned her BS/MS in Cell and Molecular Biology, completed Anatomic Pathology residency at Brigham and Women's / Harvard, and first joined the lab as a medical student where she established a melanoma therapeutic target (LXRb–ApoE). She rejoined as a postdoc in 2023.
+:::
+::: {.member-project}
+Currently studying mechanisms by which ApoE regulates cancer progression.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/behnam.jpg){fig-alt="Behnam Ebrahimi"}
+:::
+### Behnam Ebrahimi, PhD
+::: {.member-role}
+Postdoctoral Associate
+:::
+::: {.member-bio}
+Behnam earned his undergraduate and master's degrees at the University of Kerman, Iran, then completed his PhD at UT Health San Antonio investigating LIF inhibition and ferroptosis in ovarian cancer. He joined the lab in 2025.
+:::
+::: {.member-project}
+Currently studying the metabolic vulnerabilities of colorectal liver metastases.
+:::
+:::
+:::
+
+## {.member-section-header}
+Graduate Students
+
+::: {.member-grid}
+::: {.member-card}
+::: {.member-photo}
+![](images/people/alon.jpg){fig-alt="Alon Millet"}
+:::
+### Alon Millet
+::: {.member-role}
+Graduate Student · Tri-I Computational Biology
+:::
+::: {.member-bio}
+Alon was born in Israel and grew up in New Jersey. He completed a joint BS/MS in Molecular, Cellular, and Developmental Biology at Yale in 2020 and joined the lab in 2021 through the Tri-Institutional Program in Computational Biology and Medicine.
+:::
+::: {.member-project}
+Currently leveraging wet and dry lab approaches to study tumor systems immunology.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/ethan.jpg){fig-alt="Ethan Seltzer"}
+:::
+### Ethan Seltzer
+::: {.member-role}
+Graduate Student
+:::
+::: {.member-bio}
+Ethan is from New Jersey and earned his BS in Biological Sciences at Cornell, where he studied membrane fusion in *Tetrahymena*. After post-bac work at Hospital for Special Surgery on photosensitivity in lupus, he joined the lab in 2023.
+:::
+::: {.member-project}
+Currently investigating the role of innervation in cancer metastasis.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/francesca.jpg){fig-alt="Francesca Di Cristofano"}
+:::
+### Francesca Di Cristofano
+::: {.member-role}
+Graduate Student
+:::
+::: {.member-bio}
+Francesca is from Pelham, NY and grew up around her father's lab. She earned her ScB in Neurobiology at Brown in 2023 and joined the lab to work at the intersection of neuroscience and cancer biology.
+:::
+::: {.member-project}
+Currently studying how tumor–nerve interactions promote cancer metastasis.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/nitay.jpg){fig-alt="Nitay Ad-El"}
+:::
+### Nitay Ad-El
+::: {.member-role}
+Graduate Student
+:::
+::: {.member-bio}
+Nitay grew up near Jerusalem and later moved to Tel Aviv. After several years as a paramedic, he completed his BSc in Biology at Tel Aviv University and worked with Dan Peer on mRNA delivery systems. He joined the lab in 2024.
+:::
+::: {.member-project}
+Currently studying interactions between metastatic cancers and the central nervous system.
+:::
+:::
+:::
+
+## {.member-section-header}
+Staff
+
+::: {.member-grid}
+::: {.member-card}
+::: {.member-photo}
+![](images/people/sohail.jpg){fig-alt="Sohail Tavazoie"}
+:::
+### Sohail Tavazoie, MD PhD
+::: {.member-role}
+Head of Laboratory
+:::
+::: {.member-bio}
+Sohail is the Leon Hess Professor and Head of the Meyer Laboratory of Systems Cancer Biology at The Rockefeller University, and director of the NCI Rockefeller University MetNet Center. He received his undergraduate degree from UC Berkeley and his MD and PhD from Harvard Medical School. He completed internship and residency at Brigham and Women's Hospital, postdoctoral training at Harvard, and oncology fellowship at MSKCC. He is an elected member of the National Academy of Medicine and a past president of the American Society for Clinical Investigation.
+:::
+::: {.member-links}
+[Email](mailto:stavazoie@rockefeller.edu) · [Rockefeller](https://www.rockefeller.edu/our-scientists/heads-of-laboratories/973-sohail-tavazoie/)
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/nandan.jpg){fig-alt="Nandan Mandayan"}
+:::
+### Nandan Mandayan
+::: {.member-role}
+Laboratory Manager
+:::
+::: {.member-bio}
+Nandan has prior research experience in oncogenesis and stem cell biology. He manages the lab and supports members on molecular and animal studies.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/emilie.jpg){fig-alt="Emilie Wang"}
+:::
+### Emilie Wang, PhD MBA
+::: {.member-role}
+Grants Administrator
+:::
+::: {.member-bio}
+Emilie completed her PhD at Albert Einstein College of Medicine and her MBA at NYU Stern. Before joining the lab she worked for a cancer-care tech startup and previously for Médecins Sans Frontières.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/people/michelle.jpg){fig-alt="Michelle Wilson"}
+:::
+### Michelle Wilson
+::: {.member-role}
+Administrative Assistant
+:::
+::: {.member-bio}
+Michelle is an English major with a background in cultural studies, born in Costa Rica and raised in Texas. She specializes in organization with the goal of simplifying the lives of others.
+:::
+:::
+:::

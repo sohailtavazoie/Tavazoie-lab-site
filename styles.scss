@@ -1,0 +1,439 @@
+/*-- scss:defaults --*/
+
+// === Typography ===
+$font-family-serif: 'Fraunces', 'Iowan Old Style', 'Palatino', Georgia, serif;
+$font-family-sans-serif: 'Inter Tight', -apple-system, BlinkMacSystemFont, sans-serif;
+$font-family-monospace: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+
+$font-size-base: 1rem;
+$headings-font-family: $font-family-serif;
+$headings-font-weight: 400;
+$headings-line-height: 1.15;
+
+// === Colors ===
+$ink: #14141a;
+$ink-soft: #3a3a44;
+$ink-mute: #6b6b76;
+$paper: #f5f3ee;
+$paper-warm: #ede9df;
+$rule: #d8d3c5;
+$accent: #8a1c1c;
+$accent-soft: #b85a3e;
+$gold: #b08a3e;
+
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $accent;
+$link-hover-color: $ink;
+
+$navbar-bg: rgba(245, 243, 238, 0.92);
+$navbar-fg: $ink-soft;
+$footer-bg: $ink;
+$footer-fg: $paper;
+
+/*-- scss:rules --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+body {
+  font-family: $font-family-sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+// subtle paper grain across the whole site
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: none;
+  opacity: 0.5;
+  z-index: 1000;
+  mix-blend-mode: multiply;
+}
+
+h1, h2, h3, h4 {
+  font-family: $font-family-serif;
+  letter-spacing: -0.02em;
+}
+
+.eyebrow {
+  font-family: $font-family-monospace;
+  font-size: 11px;
+  color: $accent;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+
+  &::before {
+    content: '';
+    width: 36px;
+    height: 1px;
+    background: $accent;
+  }
+}
+
+// === Navbar ===
+.navbar {
+  border-bottom: 1px solid $rule;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 0.75rem 0 0.85rem;
+  min-height: 96px;
+
+  .navbar-logo {
+    max-height: 80px;
+    width: auto;
+    margin-right: 12px;
+  }
+
+  .navbar-brand {
+    font-family: $font-family-serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: $ink !important;
+    line-height: 1.4;
+    padding-top: 2px;
+    padding-bottom: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .nav-link {
+    color: $ink-soft !important;
+    font-size: 14px;
+    font-weight: 500;
+    border-bottom: 1px solid transparent;
+    padding: 4px 0 !important;
+    margin: 0 14px !important;
+    transition: color 0.2s, border-color 0.2s;
+
+    &:hover {
+      color: $accent !important;
+      border-bottom-color: $accent;
+    }
+  }
+}
+
+// === Buttons / CTAs ===
+.cta-primary {
+  background: $ink;
+  color: $paper !important;
+  padding: 14px 28px;
+  text-decoration: none !important;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.25s;
+
+  &::after { content: '→'; font-family: $font-family-serif; transition: transform 0.25s; }
+  &:hover { background: $accent; color: $paper !important; }
+  &:hover::after { transform: translateX(4px); }
+}
+
+.cta-secondary {
+  color: $ink !important;
+  text-decoration: none !important;
+  font-size: 14px;
+  font-weight: 500;
+  border-bottom: 1px solid $ink;
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
+
+  &:hover { color: $accent !important; border-color: $accent; }
+}
+
+// === Page footer ===
+.nav-footer {
+  background: $ink;
+  color: $paper;
+  padding: 60px 48px 40px;
+  border-top: none;
+
+  a { color: $paper !important; opacity: 0.85; }
+  a:hover { opacity: 1; }
+}
+
+// === Cards / sections used across pages ===
+.area-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4px;
+  background: $rule;
+  border: 1px solid $rule;
+  margin: 40px 0;
+}
+
+.area {
+  background: $paper;
+  padding: 40px;
+  transition: background 0.3s;
+
+  &:hover { background: $paper-warm; }
+
+  .area-number {
+    font-family: $font-family-monospace;
+    font-size: 11px;
+    color: $ink-mute;
+    letter-spacing: 0.1em;
+    margin-bottom: 20px;
+  }
+
+  h3 {
+    font-size: 26px;
+    margin-bottom: 18px;
+  }
+
+  p {
+    font-size: 15px;
+    color: $ink-soft;
+    margin-bottom: 24px;
+  }
+}
+
+// === Member card grid ===
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 40px;
+  margin: 40px 0;
+}
+
+.member-card {
+  .member-photo {
+    aspect-ratio: 1;
+    background: $paper-warm;
+    overflow: hidden;
+    margin-bottom: 16px;
+    border: 1px solid $rule;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s;
+    }
+
+    &:hover img { transform: scale(1.03); }
+  }
+
+  h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+    font-weight: 500;
+  }
+
+  .member-role {
+    font-family: $font-family-monospace;
+    font-size: 11px;
+    color: $accent;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .member-bio {
+    font-size: 14px;
+    color: $ink-soft;
+    line-height: 1.55;
+    margin-bottom: 10px;
+  }
+
+  .member-project {
+    font-size: 13px;
+    color: $ink;
+    font-style: italic;
+    border-left: 2px solid $accent;
+    padding-left: 12px;
+    margin-top: 12px;
+  }
+
+  .member-links {
+    margin-top: 12px;
+    font-size: 12px;
+
+    a {
+      color: $ink-mute !important;
+      text-decoration: none !important;
+      margin-right: 12px;
+
+      &:hover { color: $accent !important; }
+    }
+  }
+}
+
+.member-section-header {
+  font-family: $font-family-monospace;
+  font-size: 12px;
+  color: $accent;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-top: 1px solid $rule;
+  padding-top: 24px;
+  margin-top: 60px;
+  margin-bottom: 24px;
+}
+
+// === Publications ===
+.pub-featured {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 32px;
+  padding: 32px 0;
+  border-bottom: 1px solid $rule;
+
+  .pub-image {
+    aspect-ratio: 1;
+    background: $paper-warm;
+    border: 1px solid $rule;
+    overflow: hidden;
+
+    img { width: 100%; height: 100%; object-fit: cover; }
+  }
+
+  h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    line-height: 1.25;
+  }
+
+  .pub-authors {
+    font-size: 14px;
+    color: $ink-soft;
+    margin-bottom: 8px;
+  }
+
+  .pub-venue {
+    font-family: $font-family-monospace;
+    font-size: 12px;
+    color: $accent;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 14px;
+  }
+
+  .pub-summary {
+    font-size: 15px;
+    color: $ink-soft;
+    line-height: 1.6;
+    margin-bottom: 16px;
+  }
+
+  .pub-links a {
+    font-family: $font-family-monospace;
+    font-size: 11px;
+    color: $accent !important;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-decoration: none !important;
+    margin-right: 20px;
+
+    &:hover { color: $ink !important; }
+  }
+}
+
+.pub-list-entry {
+  padding: 16px 0;
+  border-bottom: 1px solid $rule;
+  font-size: 14px;
+  line-height: 1.5;
+
+  .pub-list-title {
+    font-weight: 500;
+    color: $ink;
+    margin-bottom: 4px;
+  }
+
+  .pub-list-meta {
+    font-size: 12px;
+    color: $ink-mute;
+  }
+
+  a { color: $accent; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+}
+
+// === Hero figure caption ===
+.figure-caption {
+  font-family: $font-family-monospace;
+  font-size: 10px;
+  color: $ink-mute;
+  letter-spacing: 0.05em;
+  padding: 8px 12px;
+  border-left: 2px solid $accent;
+  margin-top: 12px;
+}
+
+// === Lab Photos ===
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+  margin: 32px 0 60px;
+}
+
+.photo-item {
+  background: $paper-warm;
+  border: 1px solid $rule;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.4s;
+  }
+
+  &:hover img { transform: scale(1.02); }
+}
+
+.photo-caption {
+  font-family: $font-family-sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  color: $ink-soft;
+  padding: 12px 16px;
+  border-top: 1px solid $rule;
+  background: $paper;
+}
+
+// === Building image on the Join page ===
+.join-building {
+  margin: 40px 0 60px;
+  border: 1px solid $rule;
+  background: $paper-warm;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: auto;
+    max-height: 480px;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+.building-caption {
+  display: block;
+  padding: 12px 18px;
+  background: $paper;
+  border-top: 1px solid $rule;
+  font-family: $font-family-monospace;
+  font-size: 11px;
+  color: $ink-mute;
+  letter-spacing: 0.05em;
+}
+
+// === Responsive ===
+@media (max-width: 980px) {
+  .area-grid { grid-template-columns: 1fr; }
+  .pub-featured { grid-template-columns: 1fr; }
+}

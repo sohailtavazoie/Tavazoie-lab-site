@@ -1,0 +1,94 @@
+---
+title: "Lab Photos"
+pagetitle: "Lab Photos — Tavazoie Lab"
+page-layout: full
+toc: true
+toc-location: right
+toc-title: "By year"
+---
+
+::: {.section-head}
+[Lab Photos]{.eyebrow}
+
+# Our group, over the years.
+
+A chronological gallery of lab retreats, celebrations, group photos, and everyday lab life.
+:::
+
+## 2025
+
+### Wenbin Mei's Thesis Defense
+
+Wenbin's PhD defense and post-defense celebration.
+
+::: {.photo-grid}
+::: {.photo-item}
+![](images/lab-photos/2025/mei-defense-1.avif){fig-alt="Wenbin Mei's thesis defense"}
+:::
+
+::: {.photo-item}
+![](images/lab-photos/2025/mei-defense-2.avif){fig-alt="Wenbin Mei's thesis defense"}
+:::
+
+::: {.photo-item}
+![](images/lab-photos/2025/mei-defense-3.avif){fig-alt="Wenbin Mei's thesis defense"}
+:::
+:::
+
+### NYC High Schools' Holiday Lecture
+
+::: {.photo-grid}
+::: {.photo-item}
+![](images/lab-photos/2025/science-lecture-1.avif){fig-alt="NYC High Schools' Holiday Lecture"}
+:::
+
+::: {.photo-item}
+![](images/lab-photos/2025/science-lecture-2.avif){fig-alt="NYC High Schools' Holiday Lecture"}
+:::
+
+::: {.photo-item}
+![](images/lab-photos/2025/science-lecture-3.avif){fig-alt="NYC High Schools' Holiday Lecture"}
+:::
+:::
+
+### Halloween
+
+::: {.photo-grid}
+::: {.photo-item}
+![](images/lab-photos/2025/halloween.avif){fig-alt="Halloween 2025"}
+:::
+:::
+
+### Lab Lunch
+
+::: {.photo-grid}
+::: {.photo-item}
+![](images/lab-photos/2025/lab-lunch.avif){fig-alt="Lab lunch"}
+:::
+:::
+
+## 2024
+
+### Lab Retreat
+
+Annual lab retreat.
+
+::: {.photo-grid}
+::: {.photo-item}
+![](images/lab-photos/2024/retreat-2.avif){fig-alt="Lab retreat 2024"}
+:::
+
+::: {.photo-item}
+![](images/lab-photos/2024/retreat-3.avif){fig-alt="Lab retreat 2024"}
+:::
+:::
+
+## 2023
+
+### Lab Birthday Celebration
+
+::: {.photo-grid}
+::: {.photo-item}
+![](images/lab-photos/2023/lab-bday.avif){fig-alt="Lab birthday celebration"}
+:::
+:::

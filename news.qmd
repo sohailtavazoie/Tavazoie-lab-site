@@ -1,0 +1,21 @@
+---
+title: "News"
+pagetitle: "News — Tavazoie Lab"
+page-layout: full
+listing:
+  contents: posts
+  type: default
+  sort: "date desc"
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  fields: [date, title, description, categories]
+  feed: true
+toc: false
+---
+
+::: {.section-head}
+[News]{.eyebrow}
+
+# Recent announcements, papers, and recognition.
+:::

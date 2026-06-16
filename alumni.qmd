@@ -1,0 +1,680 @@
+---
+title: "Alumni"
+pagetitle: "Alumni — Tavazoie Lab"
+page-layout: full
+toc: true
+toc-location: right
+toc-title: "Sections"
+---
+
+::: {.research-hero}
+::: {.research-hero-text}
+[Alumni]{.eyebrow}
+
+# Where our scientists have gone.
+
+Over the past fifteen years, the lab has trained more than sixty scientists, and their trajectories speak to the depth of the program. Alumni have established independent research groups at UCSF, Yale, Stanford, UCLA, Columbia, Johns Hopkins, the University of Pennsylvania, Ohio State University, the University of Colorado, Roswell Park, Charité Berlin, the University of Bergen, and the National Cancer Institute, among others. In industry, our graduates lead translational research at Genmab, AstraZeneca, Merck, Intellia, and Biosplice, hold senior roles at biotech companies including TFC Therapeutics and Nuevocor, and have moved into venture and consulting at Polaris Partners and McKinsey. Our earlier-career trainees — research assistants, undergraduates, and visiting medical students — have continued into MD-PhD, PhD, and MD programs at Rockefeller, Weill-Cornell, UPenn, Stanford, Washington University, and other institutions, and into competitive residency and fellowship programs across the country. We are proud of where our scientists go and remain in close contact with them as they build their careers.
+:::
+
+::: {.research-hero-figure}
+![](images/alumni-hero.png){fig-alt="Alumni overview graphic"}
+:::
+:::
+
+## Faculty {#faculty}
+
+### Postdoctoral alumni in faculty positions
+
+::: {.member-grid}
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/hani-goodarzi.avif){fig-alt="Hani Goodarzi"}
+:::
+### Hani Goodarzi, PhD
+::: {.member-role}
+Associate Professor · UCSF · Core Member, Arc Institute
+:::
+::: {.member-bio}
+Postdoctoral training 2012–2016. Leads a research program in RNA biology and cancer at UCSF and is a core member of the Arc Institute.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/claudio-alarcon.avif){fig-alt="Claudio Alarcon"}
+:::
+### Claudio Alarcon, PhD
+::: {.member-role}
+Associate Professor · Yale School of Medicine
+:::
+::: {.member-bio}
+Postdoctoral training 2009–2017. Department of Pharmacology, Yale School of Medicine.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/nils-halberg.avif){fig-alt="Nils Halberg"}
+:::
+### Nils Halberg, PhD
+::: {.member-role}
+Associate Professor · University of Bergen
+:::
+::: {.member-bio}
+Postdoctoral training 2009–2015. Leads a research group at the University of Bergen, Norway.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/dennis-hsu.avif){fig-alt="Dennis Hsu"}
+:::
+### Dennis Hsu, MD
+::: {.member-role}
+Assistant Professor · Ohio State University
+:::
+::: {.member-bio}
+Postdoctoral training 2017–2021. Physician-scientist at Ohio State University.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/ryan-moy.avif){fig-alt="Ryan Moy"}
+:::
+### Ryan Moy, MD PhD
+::: {.member-role}
+Assistant Professor · Columbia University
+:::
+::: {.member-bio}
+Postdoctoral training 2018–2021. Physician-scientist at Columbia University in New York.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/xuhang-liu.avif){fig-alt="Xuhang Liu"}
+:::
+### Xuhang Liu, PhD
+::: {.member-role}
+Assistant Professor · Roswell Park
+:::
+::: {.member-bio}
+Postdoctoral training 2014–2022. Assistant Professor at Roswell Park Comprehensive Cancer Center, Buffalo, NY.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/veena-padmanaban.avif){fig-alt="Veena Padmanaban"}
+:::
+### Veena Padmanaban, PhD
+::: {.member-role}
+Assistant Professor · Johns Hopkins
+:::
+::: {.member-bio}
+Assistant Professor at Johns Hopkins Medical Institute.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/jose-ledo.avif){fig-alt="Jose Ledo"}
+:::
+### Jose Ledo, PhD
+::: {.member-role}
+Assistant Professor · University of Colorado
+:::
+::: {.member-bio}
+Postdoctoral training 2019–2022. Assistant Professor at the University of Colorado.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/benjamin-ostendorf.avif){fig-alt="Benjamin Ostendorf"}
+:::
+### Benjamin Ostendorf, MD PhD
+::: {.member-role}
+Group Leader · Charité, Berlin
+:::
+::: {.member-bio}
+Graduate student and postdoctoral training, completed 2021. Leads an independent research group at Charité University in Berlin.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/nori-yamaguchi.avif){fig-alt="Nori Yamaguchi"}
+:::
+### Nori Yamaguchi, MD PhD
+::: {.member-role}
+Head of Laboratory · NCI/NIH
+:::
+::: {.member-bio}
+Clinical scholar and postdoctoral training, completed 2022. Head of the Laboratory of Cancer Biology and Genetics at the National Cancer Institute, NIH.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/ethan-weinberg.jpg){fig-alt="Ethan Weinberg"}
+:::
+### Ethan Weinberg, MD
+::: {.member-role}
+Assistant Professor · Penn
+:::
+::: {.member-bio}
+Postdoctoral training 2012–2016. Assistant Professor at the University of Pennsylvania.
+:::
+:::
+
+:::
+
+### Graduate alumni in faculty positions
+
+::: {.member-grid}
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/alexander-nguyen.avif){fig-alt="Alexander Nguyen"}
+:::
+### Alexander Nguyen, MD PhD
+::: {.member-role}
+Assistant Professor · UCLA School of Medicine
+:::
+::: {.member-bio}
+Graduate student 2011–2015. Physician-scientist at UCLA.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/jason-ross.avif){fig-alt="Jason Ross"}
+:::
+### Jason Barzel Ross, MD PhD
+::: {.member-role}
+Assistant Professor · Stanford
+:::
+::: {.member-bio}
+Graduate student 2010–2015. Assistant Professor of Radiation Oncology at Stanford University.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/paul-furlow.avif){fig-alt="Paul Furlow"}
+:::
+### Paul Furlow, MD PhD
+::: {.member-role}
+Faculty · MGH / Harvard
+:::
+::: {.member-bio}
+Graduate student 2011–2015. Faculty in the Department of Thoracic Surgery at Massachusetts General Hospital / Harvard.
+:::
+:::
+:::
+
+## Industry & Biotech {#industry}
+
+::: {.member-grid}
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/nora-pencheva.avif){fig-alt="Nora Pencheva"}
+:::
+### Nora Pencheva, PhD
+::: {.member-role}
+Director, Translational Medicine Lead · Genmab
+:::
+::: {.member-bio}
+Graduate student 2010–2014. Leads translational research efforts at Genmab in the Netherlands.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/jia-min-loo.avif){fig-alt="Jia Min Loo"}
+:::
+### Jia Min Loo, PhD
+::: {.member-role}
+Senior Director · Nuevocor
+:::
+::: {.member-bio}
+Graduate student 2009–2015. Senior Director at Nuevocor, Singapore.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/kim-png.avif){fig-alt="Kim Png"}
+:::
+### Kim Png, PhD
+::: {.member-role}
+Principal · Polaris Partners
+:::
+::: {.member-bio}
+Graduate student 2009–2013. Principal at Polaris Partners (Singapore / NYC).
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/lisa-fish.jpg){fig-alt="Lisa Fish"}
+:::
+### Lisa Fish, PhD
+::: {.member-role}
+Director of Research · Exai Bio
+:::
+::: {.member-bio}
+Graduate student 2009–2015. Director of Research at Exai Bio in San Francisco.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/bernardo-tavora.jpg){fig-alt="Bernardo Tavora"}
+:::
+### Bernardo Tavora, PhD
+::: {.member-role}
+Principal Scientist · TFC Therapeutics
+:::
+::: {.member-bio}
+Postdoctoral training 2013–2020. Now Principal Scientist at TFC Therapeutics.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/mira-patel.jpg){fig-alt="Mira Patel"}
+:::
+### Mira Patel, MD
+::: {.member-role}
+Medical Director, Oncology R&D · AstraZeneca
+:::
+::: {.member-bio}
+Clinical scholar 2020–2024. Medical Director for Early Global Development in Oncology R&D at AstraZeneca.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/maria-liberti.jpg){fig-alt="Maria Liberti"}
+:::
+### Maria Liberti, PhD
+::: {.member-role}
+Clinical Scientist · Merck
+:::
+::: {.member-bio}
+Postdoctoral training 2018–2020. Clinical Scientist at Merck.
+:::
+:::
+
+::: {.member-card}
+::: {.member-photo}
+![](images/alumni/caitlin-sengelaub.jpg){fig-alt="Caitlin Sengelaub"}
+:::
+### Caitlin Sengelaub, PhD
+::: {.member-role}
+Consultant · McKinsey & Company
+:::
+::: {.member-bio}
+Graduate student 2011–2015. Healthcare and biotech management consultant at McKinsey, Boston.
+:::
+:::
+
+::: {.member-card}
+### Elizabeth McMillan, PhD
+::: {.member-role}
+Director, Target Discovery · Biosplice
+:::
+::: {.member-bio}
+Postdoctoral training 2017–2019. Director of Target Discovery at Biosplice Therapeutics, San Diego.
+:::
+:::
+
+::: {.member-card}
+### Jizi Ren, PhD
+::: {.member-role}
+Senior Scientist · Intellia
+:::
+::: {.member-bio}
+Postdoctoral training 2016–2018. Senior Scientist at Intellia Therapeutics in Boston.
+:::
+:::
+
+::: {.member-card}
+### Yuehyi Gloria Wu, MD PhD
+::: {.member-role}
+Consultant · McKinsey & Company
+:::
+::: {.member-bio}
+Graduate student 2013–2017. Healthcare and biotech management consultant at McKinsey, San Francisco.
+:::
+:::
+:::
+
+## Clinical & Physician-Scientists {#clinical}
+
+::: {.member-grid}
+::: {.member-card}
+### Christopher Rouya, PhD
+::: {.member-role}
+Medical Student · Harvard Medical School
+:::
+::: {.member-bio}
+Graduate student 2015–2022. Now a medical student at Harvard Medical School.
+:::
+:::
+
+::: {.member-card}
+### Maria Passarelli, MD PhD
+::: {.member-role}
+Resident · Boston Children's / Harvard
+:::
+::: {.member-bio}
+Graduate student 2017–2021. Pediatrics Research Track at Boston Children's Hospital / Harvard.
+:::
+:::
+
+::: {.member-card}
+### Nneoma Adaku, MD PhD
+::: {.member-role}
+Intern · Brigham and Women's / Harvard
+:::
+::: {.member-bio}
+Graduate student 2018–2022. Internal medicine intern at Brigham and Women's Hospital / Harvard.
+:::
+:::
+
+::: {.member-card}
+### Lisa Noble, PhD
+::: {.member-role}
+Otolaryngology Surgery · Duke
+:::
+::: {.member-bio}
+Graduate student 2014–2019. Otolaryngology surgical training at Duke University.
+:::
+:::
+
+::: {.member-card}
+### Doowon Huh, PhD
+::: {.member-role}
+Ophthalmology Fellowship · Pittsburgh
+:::
+::: {.member-bio}
+Research assistant 2010–2012, graduate student 2014–2019. Ophthalmologic surgery fellowship at the University of Pittsburgh.
+:::
+:::
+
+::: {.member-card}
+### Ethan Ravetch, MD
+::: {.member-role}
+Breast Surgery Fellow · Mount Sinai
+:::
+::: {.member-bio}
+Clinical scholar 2017–2019. Breast surgery fellowship at Mount Sinai Medical Center, NY.
+:::
+:::
+
+::: {.member-card}
+### Baris Boyraz, MD PhD
+::: {.member-role}
+Assistant Professor · Weill Cornell
+:::
+::: {.member-bio}
+Clinical scholar 2017–2019. Assistant Professor of Pathology and Laboratory Medicine at Weill Cornell Medicine.
+:::
+:::
+
+::: {.member-card}
+### Alexis Scherl, MD PhD
+::: {.member-role}
+Research Pathologist · Genentech
+:::
+::: {.member-bio}
+Clinical scholar 2011–2012. Research pathologist at Genentech.
+:::
+:::
+
+::: {.member-card}
+### Hien Tran, MD PhD
+::: {.member-role}
+Dermatologic Surgeon · UC Irvine / Kaiser Permanente
+:::
+::: {.member-bio}
+Clinical scholar 2009–2010. Dermatologic surgery practice.
+:::
+:::
+
+::: {.member-card}
+### Hyeseung Lee, PhD
+::: {.member-role}
+Postdoctoral Associate · MIT
+:::
+::: {.member-bio}
+Graduate student 2009–2015. Postdoctoral associate in the Heiman lab at MIT.
+:::
+:::
+
+::: {.member-card}
+### Ilana Pollack, MS
+::: {.member-role}
+Medical Student · Emory
+:::
+::: {.member-bio}
+Graduate student 2015–2018. Medical student at Emory University.
+:::
+:::
+:::
+
+## Research Assistants & Early-Career Trainees {#trainees}
+
+Research assistants and early-career trainees who have gone on to medical school, residency, graduate programs, and biotech careers.
+
+::: {.member-grid}
+::: {.member-card}
+### Jana Bilanovic
+::: {.member-role}
+PhD Student · Rockefeller
+:::
+::: {.member-bio}
+Pre-doctoral training 2019–2021. PhD student at The Rockefeller University.
+:::
+:::
+
+::: {.member-card}
+### Ji-Young Kim
+::: {.member-role}
+Postdoctoral Fellow · MSKCC
+:::
+::: {.member-bio}
+Pre-doctoral training 2018–2019. Postdoctoral fellow at Memorial Sloan Kettering Cancer Center.
+:::
+:::
+
+::: {.member-card}
+### Jenny Gao
+::: {.member-role}
+MD-PhD Student · UMass
+:::
+::: {.member-bio}
+Research assistant 2018–2020. MD-PhD program at the University of Massachusetts.
+:::
+:::
+
+::: {.member-card}
+### Mahan Sadjadi, MD
+::: {.member-role}
+Clinician-Scientist · Münster
+:::
+::: {.member-bio}
+Medical student trainee 2015–2016. Clinician-scientist in critical care at University Hospital Münster.
+:::
+:::
+
+::: {.member-card}
+### Mark Derbyshire
+::: {.member-role}
+Resident Physician · University of Vermont
+:::
+::: {.member-bio}
+Research assistant 2017–2019. Residency at the University of Vermont.
+:::
+:::
+
+::: {.member-card}
+### Mitsukuni Yoshida
+::: {.member-role}
+Anesthesiology Resident · WashU
+:::
+::: {.member-bio}
+Research assistant 2009–2012. Completed MD-PhD at Washington University; anesthesiology resident there.
+:::
+:::
+
+::: {.member-card}
+### Helen Tian
+::: {.member-role}
+Pediatric Oncology Fellow · UCSF
+:::
+::: {.member-bio}
+Research assistant 2014–2016. Pediatric oncology fellowship at UCSF.
+:::
+:::
+
+::: {.member-card}
+### Hoang Nguyen
+::: {.member-role}
+Otolaryngology Resident · MGH / Harvard
+:::
+::: {.member-bio}
+Research assistant 2014–2016. Otolaryngology physician-scientist resident at MGH / Harvard Medical School.
+:::
+:::
+
+::: {.member-card}
+### Kristina Navrazhina
+::: {.member-role}
+Dermatology Resident · Mount Sinai
+:::
+::: {.member-bio}
+Undergraduate trainee 2012–2014. Dermatology resident and physician scientist at Mount Sinai.
+:::
+:::
+
+::: {.member-card}
+### Colin Buss
+::: {.member-role}
+Biotech IP · Wolf Greenfield
+:::
+::: {.member-bio}
+Research assistant 2011–2013. Biotech intellectual property specialist at Wolf Greenfield Law Firm.
+:::
+:::
+
+::: {.member-card}
+### Julia Berthet
+::: {.member-role}
+Scientist · Vertex Pharmaceuticals
+:::
+::: {.member-bio}
+Research assistant 2010–2011. Stem cell research scientist at Vertex Pharmaceuticals, Cambridge, MA.
+:::
+:::
+
+::: {.member-card}
+### Fung Ying Man, MD
+::: {.member-role}
+Vascular Surgeon · Charité Berlin
+:::
+::: {.member-bio}
+Research assistant 2010–2012. Vascular surgeon at Charité University Hospital, Berlin.
+:::
+:::
+:::
+
+## Visiting & International Trainees {#international}
+
+Visiting medical students and short-term trainees who completed research in the lab and continued in clinical or research careers.
+
+::: {.member-grid}
+::: {.member-card}
+### Juliane Brauer
+::: {.member-role}
+Medical Student · Albert-Ludwigs University
+:::
+:::
+
+::: {.member-card}
+### Tobias Mederer
+::: {.member-role}
+Medical Student · University of Regensburg
+:::
+:::
+
+::: {.member-card}
+### Kimia Tafreshian
+::: {.member-role}
+Medical Student · Charité Berlin
+:::
+:::
+
+::: {.member-card}
+### Mathias Yuan
+::: {.member-role}
+Medical Student · University of Hamburg
+:::
+:::
+
+::: {.member-card}
+### Simon Ruffing
+::: {.member-role}
+Medical Student · University of Münster
+:::
+:::
+
+::: {.member-card}
+### Marc Missmahl, MD
+::: {.member-role}
+Anesthesiology Resident · Argentina
+:::
+:::
+
+::: {.member-card}
+### Raissa Tanqueco, MD
+::: {.member-role}
+Psychiatrist · Hawaii
+:::
+:::
+
+::: {.member-card}
+### Steven Zhang
+::: {.member-role}
+Spine Surgery Fellow · WashU
+:::
+:::
+
+::: {.member-card}
+### Logan Mendez
+::: {.member-role}
+General Surgery Resident · Rush University
+:::
+:::
+:::
+
+## Lab Administration {#admin}
+
+::: {.member-grid}
+::: {.member-card}
+### Emily Mandel
+::: {.member-role}
+Award-winning novelist
+:::
+::: {.member-bio}
+Lab Administrator 2009–2015. Emily Mandel — Emily St. John Mandel — is the author of *Station Eleven* and *Sea of Tranquility*.
+:::
+:::
+:::
+
+::: {.callout-note appearance="simple"}
+**Are you a Tavazoie Lab alumnus and your entry is missing or out of date?** Please email us at [stavazoie@rockefeller.edu](mailto:stavazoie@rockefeller.edu) — we'd love to keep this list current.
+:::

@@ -1,0 +1,65 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "!README.md"
+
+website:
+  title: "Tavazoie Lab"
+  description: "Laboratory of Systems Cancer Biology at The Rockefeller University"
+  site-url: https://www.tavazoie-lab.org
+  favicon: images/favicon.png
+  open-graph: true
+  twitter-card: true
+
+  navbar:
+    background: light
+    pinned: true
+    logo: images/Rockefeller-seal.jpg
+    logo-alt: "The Rockefeller University"
+    title: "Tavazoie Lab"
+    left:
+      - text: "Research"
+        href: research.qmd
+      - text: "People"
+        href: people.qmd
+      - text: "Publications"
+        href: publications.qmd
+      - text: "News"
+        href: news.qmd
+      - text: "Alumni"
+        href: alumni.qmd
+      - text: "Lab Photos"
+        href: lab-photos.qmd
+      - text: "Join"
+        href: join.qmd
+
+  page-footer:
+    background: dark
+    left: |
+      **Tavazoie Lab**
+      Laboratory of Systems Cancer Biology
+      Kravis Research Building
+      The Rockefeller University
+      1230 York Avenue · New York, NY 10065
+    center:
+      - text: "Email PI"
+        href: "mailto:stavazoie@rockefeller.edu"
+      - text: "Rockefeller Profile"
+        href: "https://www.rockefeller.edu/our-scientists/heads-of-laboratories/973-sohail-tavazoie/"
+    right: "© 2026 Tavazoie Laboratory · NCI MetNet Center"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    css: extra.css
+    toc: false
+    page-layout: full
+    grid:
+      sidebar-width: 0px
+      body-width: 1400px
+      margin-width: 0px
+      gutter-width: 1.5rem

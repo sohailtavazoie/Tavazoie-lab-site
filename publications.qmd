@@ -1,0 +1,829 @@
+---
+title: "Publications"
+pagetitle: "Publications — Tavazoie Lab"
+page-layout: full
+toc: true
+toc-location: right
+toc-title: "Years"
+---
+
+::: {.research-hero}
+::: {.research-hero-text}
+[Publications]{.eyebrow}
+
+# Selected and recent work.
+
+A complete, automatically-updating publication list is also available on [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tavazoie+SF%5BAuthor%5D&sort=date). PDF links below go to PubMed Central (PMC) when an open-access version is available, otherwise to the journal.
+:::
+
+::: {.research-hero-figure}
+![](images/publications-hero.png){fig-alt="Publications overview graphic"}
+:::
+:::
+
+## Featured Publications
+
+::: {.pub-featured}
+::: {.pub-image}
+![](images/pubs/cell-2025-pcsk9.jpg){fig-alt="Graphical abstract"}
+:::
+::: {}
+### A commonly inherited human PCSK9 germline variant drives breast cancer metastasis via LRP1 receptor
+::: {.pub-authors}
+Mei W, Faraj Tabrizi S, Godina C, …, Jernstrom H, Tavazoie SF
+:::
+::: {.pub-venue}
+**Cell** · 2025 · 188(2):371-389.e28
+:::
+::: {.pub-summary}
+A commonly inherited PCSK9 germline variant promotes breast cancer metastasis through LRP1 signaling, identifying a heritable driver of metastatic risk and a candidate therapeutic axis.
+:::
+::: {.pub-links}
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(24)01326-6) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC11770377/pdf/)
+:::
+:::
+:::
+
+::: {.pub-featured}
+::: {.pub-image}
+![](images/pubs/nature-2024-substanceP.jpg){fig-alt="Graphical abstract"}
+:::
+::: {}
+### Neuronal substance P drives metastasis through an extracellular RNA-TLR7 axis
+::: {.pub-authors}
+Padmanaban V, Keller I, Seltzer ES, Ostendorf BN, Kerner Z, Tavazoie SF
+:::
+::: {.pub-venue}
+**Nature** · 2024 · 633(8028):207-215
+:::
+::: {.pub-summary}
+Neuronal substance P released into the tumor microenvironment drives metastatic dissemination via an extracellular RNA-TLR7 axis, revealing a previously unrecognized neural input to cancer progression.
+:::
+::: {.pub-links}
+[PDF](https://www.nature.com/articles/s41586-024-07767-5.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC11633843/pdf/)
+:::
+:::
+:::
+
+::: {.pub-featured}
+::: {.pub-image}
+![](images/pubs/nature-2022-apoe-covid.jpg){fig-alt="Graphical abstract"}
+:::
+::: {}
+### Common human genetic variants of APOE impact murine COVID-19 mortality
+::: {.pub-authors}
+Ostendorf BN, Patel MA, Bilanovic J, …, Rice CM, Tavazoie SF
+:::
+::: {.pub-venue}
+**Nature** · 2022 · 611(7935):346-351
+:::
+::: {.pub-summary}
+Human APOE genotype influences murine SARS-CoV-2 mortality, revealing APOE as a genetic link between Alzheimer's risk and anti-viral immunity.
+:::
+::: {.pub-links}
+[PDF](https://www.nature.com/articles/s41586-022-05344-2.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC10957240/pdf/)
+:::
+:::
+:::
+
+::: {.pub-featured}
+::: {.pub-image}
+![](images/pubs/nature-2020-tlr3slit2.jpg){fig-alt="Graphical abstract"}
+:::
+::: {}
+### Tumoural activation of TLR3-SLIT2 axis in endothelium drives metastasis
+::: {.pub-authors}
+Tavora B, Mederer T, Wessel KJ, …, Goodarzi H, Tavazoie SF
+:::
+::: {.pub-venue}
+**Nature** · 2020 · 586(7828):299-304
+:::
+::: {.pub-summary}
+Cancer cell-secreted RNAs engage endothelial TLR3 to activate a SLIT2 program that drives metastasis, identifying a tumor-endothelial signaling axis amenable to therapeutic blockade.
+:::
+::: {.pub-links}
+[PDF](https://www.nature.com/articles/s41586-020-2774-y.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC8088828/pdf/)
+:::
+:::
+:::
+
+::: {.pub-featured}
+::: {.pub-image}
+![](images/pubs/natmed-2020-apoe-melanoma.jpg){fig-alt="Graphical abstract"}
+:::
+::: {}
+### Common germline variants of the human APOE gene modulate melanoma progression and survival
+::: {.pub-authors}
+Ostendorf BN, Bilanovic J, Adaku N, …, Vaughan RD, Tavazoie SF
+:::
+::: {.pub-venue}
+**Nature medicine** · 2020 · 26(7):1048-1053
+:::
+::: {.pub-summary}
+Common APOE germline variants modulate melanoma progression and survival in patients and in mouse models — the first demonstration that an inherited human genetic variant directly alters cancer progression, metastasis, and human survival outcomes.
+:::
+::: {.pub-links}
+[PDF](https://www.nature.com/articles/s41591-020-0879-3.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC8058866/pdf/)
+:::
+:::
+:::
+
+::: {.pub-featured}
+::: {.pub-image}
+![](images/pubs/cell-2018-lxr.jpg){fig-alt="Graphical abstract"}
+:::
+::: {}
+### LXR/ApoE Activation Restricts Innate Immune Suppression in Cancer
+::: {.pub-authors}
+Tavazoie MF, Pollack I, Tanqueco R, …, Mucida D, Tavazoie SF
+:::
+::: {.pub-venue}
+**Cell** · 2018 · 172(4):825-840.e18
+:::
+::: {.pub-summary}
+LXR/ApoE activation restricts the accumulation of myeloid-derived suppressor cells and unleashes anti-tumor immunity — a discovery that motivated the clinical translation of LXR agonists for solid tumors.
+:::
+::: {.pub-links}
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(17)31506-4) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC5846344/pdf/)
+:::
+:::
+:::
+
+::: {.pub-featured}
+::: {.pub-image}
+![](images/pubs/cell-2016-trna.jpg){fig-alt="Graphical abstract"}
+:::
+::: {}
+### Modulated Expression of Specific tRNAs Drives Gene Expression and Cancer Progression
+::: {.pub-authors}
+Goodarzi H, Nguyen HCB, Zhang S, Dill BD, Molina H, Tavazoie SF
+:::
+::: {.pub-venue}
+**Cell** · 2016 · 165(6):1416-1427
+:::
+::: {.pub-summary}
+Specific tRNAs are dynamically modulated during breast cancer progression and drive metastasis by selectively enhancing translation of pro-metastatic transcripts — overturning the view of tRNAs as static adaptors.
+:::
+::: {.pub-links}
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(16)30649-3) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4915377/pdf/)
+:::
+:::
+:::
+
+::: {.pub-featured}
+::: {.pub-image}
+![](images/pubs/cell-2015-ckb.jpg){fig-alt="Graphical abstract"}
+:::
+::: {}
+### Extracellular metabolic energetics can promote cancer progression
+::: {.pub-authors}
+Loo JM, Scherl A, Nguyen A, …, Paty PB, Tavazoie SF
+:::
+::: {.pub-venue}
+**Cell** · 2015 · 160(3):393-406
+:::
+::: {.pub-summary}
+Extracellular creatine and creatine kinase fuel cancer progression through metabolic energetics, defining the CKB axis as a target for blocking metastatic colonization in colorectal cancer.
+:::
+::: {.pub-links}
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(14)01588-8) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4312495/pdf/)
+:::
+:::
+:::
+
+::: {.pub-featured}
+::: {.pub-image}
+![](images/pubs/cell-2012-apoe.jpg){fig-alt="Graphical abstract"}
+:::
+::: {}
+### Convergent multi-miRNA targeting of ApoE drives LRP1/LRP8-dependent melanoma metastasis and angiogenesis
+::: {.pub-authors}
+Pencheva N, Tran H, Buss C, …, Busam K, Tavazoie SF
+:::
+::: {.pub-venue}
+**Cell** · 2012 · 151(5):1068-82
+:::
+::: {.pub-summary}
+Convergent targeting of ApoE by multiple metastasis-promoting microRNAs drives melanoma progression and angiogenesis via LRP1 and LRP8 — the lab's first identification of ApoE as a metastasis-suppressing endogenous factor.
+:::
+::: {.pub-links}
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(12)01289-5) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC3753115/pdf/)
+:::
+:::
+:::
+
+## All Publications
+
+### 2026
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[A MERTK-Targeting Antibody-Drug Conjugate Selectively Depletes M2 Tumor- Associated Macrophages and MERTK-Expressing Cancer Cells](https://doi.org/10.1158/0008-5472.CAN-25-2998)
+:::
+::: {.pub-list-meta}
+Takeda S, Sridhar S, Schefer D, …, Tavazoie SF, …, Tavazoie MF, Kurth I · **Cancer research** · 2026 · 86(8):2024-2041
+
+
+:::
+:::
+
+### 2025
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[A commonly inherited human PCSK9 germline variant drives breast cancer metastasis via LRP1 receptor](https://www.cell.com/action/showPdf?pii=S0092-8674(24)01326-6)
+:::
+::: {.pub-list-meta}
+Mei W, Faraj Tabrizi S, Godina C, …, Jernstrom H, Tavazoie SF · **Cell** · 2025 · 188(2):371-389.e28
+
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(24)01326-6) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC11770377/pdf/)
+:::
+:::
+
+### 2024
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[An exhausted-like microglial population accumulates in aged and APOE4 genotype Alzheimer's brains](https://www.cell.com/action/showPdf?pii=S1074-7613(23)00532-0)
+:::
+::: {.pub-list-meta}
+Millet A, Ledo JH, Tavazoie SF · **Immunity** · 2024 · 57(1):153-170.e6
+
+[PDF](https://www.cell.com/action/showPdf?pii=S1074-7613(23)00532-0) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC10805152/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[A Targetable Secreted Neural Protein Drives Pancreatic Cancer Metastatic Colonization and HIF1alpha Nuclear Retention](https://pmc.ncbi.nlm.nih.gov/articles/PMC11611693/pdf/)
+:::
+::: {.pub-list-meta}
+Yamaguchi N, Wu YG, Ravetch E, …, Iacobuzio-Donahue CA, Tavazoie SF · **Cancer discovery** · 2024 · 14(12):2489-2508
+
+[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC11611693/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Neuronal substance P drives metastasis through an extracellular RNA-TLR7 axis](https://www.nature.com/articles/s41586-024-07767-5.pdf)
+:::
+::: {.pub-list-meta}
+Padmanaban V, Keller I, Seltzer ES, Ostendorf BN, Kerner Z, Tavazoie SF · **Nature** · 2024 · 633(8028):207-215
+
+[PDF](https://www.nature.com/articles/s41586-024-07767-5.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC11633843/pdf/)
+:::
+:::
+
+### 2023
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Arginine limitation drives a directed codon-dependent DNA sequence evolution response in colorectal cancer cells](https://www.science.org/doi/pdf/10.1126/sciadv.ade9120)
+:::
+::: {.pub-list-meta}
+Hsu DJ, Gao J, Yamaguchi N, …, Tavazoie S, Tavazoie SF · **Science advances** · 2023 · 9(1):eade9120
+
+[PDF](https://www.science.org/doi/pdf/10.1126/sciadv.ade9120) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC9821863/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Apolipoprotein E2 Stimulates Protein Synthesis and Promotes Melanoma Progression and Metastasis](https://pmc.ncbi.nlm.nih.gov/articles/PMC10740391/pdf/)
+:::
+::: {.pub-list-meta}
+Adaku N, Ostendorf BN, Mei W, Tavazoie SF · **Cancer research** · 2023 · 83(18):3013-3025
+
+[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC10740391/pdf/)
+:::
+:::
+
+### 2022
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Leucyl-tRNA synthetase is a tumour suppressor in breast cancer and regulates codon-dependent translation dynamics](https://www.nature.com/articles/s41556-022-00856-5.pdf)
+:::
+::: {.pub-list-meta}
+Passarelli MC, Pinzaru AM, Asgharian H, …, Goodarzi H, Tavazoie SF · **Nature cell biology** · 2022 · 24(3):307-315
+
+[PDF](https://www.nature.com/articles/s41556-022-00856-5.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC8977047/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[RIP(K)ing away immunotherapy resistance](https://www.cell.com/action/showPdf?pii=S1074-7613(22)00133-9)
+:::
+::: {.pub-list-meta}
+Patel MA, Tavazoie SF · **Immunity** · 2022 · 55(4):580-582
+
+[PDF](https://www.cell.com/action/showPdf?pii=S1074-7613(22)00133-9)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Functional genetic screen identifies ITPR3/calcium/RELB axis as a driver of colorectal cancer metastatic liver colonization](https://www.cell.com/action/showPdf?pii=S1534-5807(22)00250-7)
+:::
+::: {.pub-list-meta}
+Moy RH, Nguyen A, Loo JM, …, Tavazoie S, Tavazoie SF · **Developmental cell** · 2022 · 57(9):1146-1159.e7
+
+[PDF](https://www.cell.com/action/showPdf?pii=S1534-5807(22)00250-7) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC9446818/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[A pro-metastatic tRNA fragment drives Nucleolin oligomerization and stabilization of its bound metabolic mRNAs](https://www.cell.com/action/showPdf?pii=S1097-2765(22)00442-7)
+:::
+::: {.pub-list-meta}
+Liu X, Mei W, Padmanaban V, …, Tavora B, Tavazoie SF · **Molecular cell** · 2022 · 82(14):2604-2617.e8
+
+[PDF](https://www.cell.com/action/showPdf?pii=S1097-2765(22)00442-7) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC9444141/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Common human genetic variants of APOE impact murine COVID-19 mortality](https://www.nature.com/articles/s41586-022-05344-2.pdf)
+:::
+::: {.pub-list-meta}
+Ostendorf BN, Patel MA, Bilanovic J, …, Rice CM, Tavazoie SF · **Nature** · 2022 · 611(7935):346-351
+
+[PDF](https://www.nature.com/articles/s41586-022-05344-2.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC10957240/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Two isoleucyl tRNAs that decode synonymous codons divergently regulate breast cancer metastatic growth by controlling translation of proliferation-regulating genes](https://www.nature.com/articles/s43018-022-00469-9.pdf)
+:::
+::: {.pub-list-meta}
+Earnest-Noble LB, Hsu D, Chen S, …, Goodarzi H, Tavazoie SF · **Nature cancer** · 2022 · 3(12):1484-1497
+
+[PDF](https://www.nature.com/articles/s43018-022-00469-9.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC11323107/pdf/)
+:::
+:::
+
+### 2021
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[A stress-induced tyrosine-tRNA depletion response mediates codon-based translational repression and growth suppression](https://www.embopress.org/doi/pdf/10.15252/embj.2020106696)
+:::
+::: {.pub-list-meta}
+Huh D, Passarelli MC, Gao J, …, Goodarzi H, Tavazoie SF · **The EMBO journal** · 2021 · 40(2):e106696
+
+[PDF](https://www.embopress.org/doi/pdf/10.15252/embj.2020106696) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC7809793/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Therapeutic targeting of SLC6A8 creatine transporter suppresses colon cancer progression and modulates human creatine levels](https://www.science.org/doi/pdf/10.1126/sciadv.abi7511)
+:::
+::: {.pub-list-meta}
+Kurth I, Yamaguchi N, Andreu-Agullo C, …, Tavazoie MF, Tavazoie SF · **Science advances** · 2021 · 7(41):eabi7511
+
+[PDF](https://www.science.org/doi/pdf/10.1126/sciadv.abi7511) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC8494442/pdf/)
+:::
+:::
+
+### 2020
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Autophagy Suppresses Breast Cancer Metastasis](https://www.cell.com/action/showPdf?pii=S1534-5807(20)30101-5)
+:::
+::: {.pub-list-meta}
+Ostendorf BN, Tavazoie SF · **Developmental cell** · 2020 · 52(5):542-544
+
+[PDF](https://www.cell.com/action/showPdf?pii=S1534-5807(20)30101-5)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Common germline variants of the human APOE gene modulate melanoma progression and survival](https://www.nature.com/articles/s41591-020-0879-3.pdf)
+:::
+::: {.pub-list-meta}
+Ostendorf BN, Bilanovic J, Adaku N, …, Vaughan RD, Tavazoie SF · **Nature medicine** · 2020 · 26(7):1048-1053
+
+[PDF](https://www.nature.com/articles/s41591-020-0879-3.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC8058866/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Tumoural activation of TLR3-SLIT2 axis in endothelium drives metastasis](https://www.nature.com/articles/s41586-020-2774-y.pdf)
+:::
+::: {.pub-list-meta}
+Tavora B, Mederer T, Wessel KJ, …, Goodarzi H, Tavazoie SF · **Nature** · 2020 · 586(7828):299-304
+
+[PDF](https://www.nature.com/articles/s41586-020-2774-y.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC8088828/pdf/)
+:::
+:::
+
+### 2019
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[PCK1 and DHODH drive colorectal cancer liver metastatic colonization and hypoxic growth by promoting nucleotide synthesis](https://elifesciences.org/articles/52135.pdf)
+:::
+::: {.pub-list-meta}
+Yamaguchi N, Weinberg EM, Nguyen A, …, de Stanchina E, Tavazoie SF · **eLife** · 2019 · 8
+
+[PDF](https://elifesciences.org/articles/52135.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC7299340/pdf/)
+:::
+:::
+
+### 2018
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[LXR/ApoE Activation Restricts Innate Immune Suppression in Cancer](https://www.cell.com/action/showPdf?pii=S0092-8674(17)31506-4)
+:::
+::: {.pub-list-meta}
+Tavazoie MF, Pollack I, Tanqueco R, …, Mucida D, Tavazoie SF · **Cell** · 2018 · 172(4):825-840.e18
+
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(17)31506-4) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC5846344/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[An adaptive stress-induced tRNA depletion response mediates codon-based gene repression and growth suppression](https://pubmed.ncbi.nlm.nih.gov//)
+:::
+::: {.pub-list-meta}
+Huh,Doowon,, Passarelli,Maria,C, Gap,Jenny,, …, Goodarzi,Hani,, Tavazoie,Sohail,F · **** · 2018
+
+
+:::
+:::
+
+### 2017
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[MicroRNA-203 predicts human survival after resection of colorectal liver metastasis](https://pmc.ncbi.nlm.nih.gov/articles/PMC5386650/pdf/)
+:::
+::: {.pub-list-meta}
+Kingham TP, Nguyen HCB, Zheng J, …, Goodarzi H, Tavazoie SF · **Oncotarget** · 2017 · 8(12):18821-18831
+
+[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC5386650/pdf/)
+:::
+:::
+
+### 2016
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[PTPRN2 and PLCbeta1 promote metastatic breast cancer cell migration through PI(4,5)P2-dependent actin remodeling](https://www.embopress.org/doi/pdf/10.15252/embj.201591973)
+:::
+::: {.pub-list-meta}
+Sengelaub CA, Navrazhina K, Ross JB, Halberg N, Tavazoie SF · **The EMBO journal** · 2016 · 35(1):62-76
+
+[PDF](https://www.embopress.org/doi/pdf/10.15252/embj.201591973) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4717998/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[PKLR promotes colorectal cancer liver colonization through induction of glutathione synthesis](https://www.jci.org/articles/view/83587/pdf)
+:::
+::: {.pub-list-meta}
+Nguyen A, Loo JM, Mital R, …, de Stanchina E, Tavazoie SF · **The Journal of clinical investigation** · 2016 · 126(2):681-94
+
+[PDF](https://www.jci.org/articles/view/83587/pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731165/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Muscleblind-like 1 suppresses breast cancer metastatic colonization and stabilizes metastasis suppressor transcripts](https://genesdev.cshlp.org/content/by/doi/10.1101/gad.270645.115.full.pdf)
+:::
+::: {.pub-list-meta}
+Fish L, Pencheva N, Goodarzi H, Tran H, Yoshida M, Tavazoie SF · **Genes & development** · 2016 · 30(4):386-98
+
+[PDF](https://genesdev.cshlp.org/content/by/doi/10.1101/gad.270645.115.full.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4762424/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[PITPNC1 Recruits RAB1B to the Golgi Network to Drive Malignant Secretion](https://www.cell.com/action/showPdf?pii=S1535-6108(16)30047-2)
+:::
+::: {.pub-list-meta}
+Halberg N, Sengelaub CA, Navrazhina K, Molina H, Uryu K, Tavazoie SF · **Cancer cell** · 2016 · 29(3):339-353
+
+[PDF](https://www.cell.com/action/showPdf?pii=S1535-6108(16)30047-2) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC5300038/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Highly variable cancer subpopulations that exhibit enhanced transcriptome variability and metastatic fitness](https://www.nature.com/articles/ncomms11246.pdf)
+:::
+::: {.pub-list-meta}
+Nguyen A, Yoshida M, Goodarzi H, Tavazoie SF · **Nature communications** · 2016 · 7:11246
+
+[PDF](https://www.nature.com/articles/ncomms11246.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4857405/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Modulated Expression of Specific tRNAs Drives Gene Expression and Cancer Progression](https://www.cell.com/action/showPdf?pii=S0092-8674(16)30649-3)
+:::
+::: {.pub-list-meta}
+Goodarzi H, Nguyen HCB, Zhang S, Dill BD, Molina H, Tavazoie SF · **Cell** · 2016 · 165(6):1416-1427
+
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(16)30649-3) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4915377/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Cancer: Endothelial-cell killing promotes metastasis](https://www.nature.com/articles/nature19465.pdf)
+:::
+::: {.pub-list-meta}
+Alarcon CR, Tavazoie SF · **Nature** · 2016 · 536(7615):154-5
+
+[PDF](https://www.nature.com/articles/nature19465.pdf)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[TMEM2 Is a SOX4-Regulated Gene That Mediates Metastatic Migration and Invasion in Breast Cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC5110434/pdf/)
+:::
+::: {.pub-list-meta}
+Lee H, Goodarzi H, Tavazoie SF, Alarcon CR · **Cancer research** · 2016 · 76(17):4994-5005
+
+[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC5110434/pdf/)
+:::
+:::
+
+### 2015
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Extracellular metabolic energetics can promote cancer progression](https://www.cell.com/action/showPdf?pii=S0092-8674(14)01588-8)
+:::
+::: {.pub-list-meta}
+Loo JM, Scherl A, Nguyen A, …, Paty PB, Tavazoie SF · **Cell** · 2015 · 160(3):393-406
+
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(14)01588-8) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4312495/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[N6-methyladenosine marks primary microRNAs for processing](https://www.nature.com/articles/nature14281.pdf)
+:::
+::: {.pub-list-meta}
+Alarcon CR, Lee H, Goodarzi H, Halberg N, Tavazoie SF · **Nature** · 2015 · 519(7544):482-5
+
+[PDF](https://www.nature.com/articles/nature14281.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4475635/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Identification of molecular determinants of primary and metastatic tumour re-initiation in breast cancer](https://www.nature.com/articles/ncb3148.pdf)
+:::
+::: {.pub-list-meta}
+Ross JB, Huh D, Noble LB, Tavazoie SF · **Nature cell biology** · 2015 · 17(5):651-64
+
+[PDF](https://www.nature.com/articles/ncb3148.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4609531/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Endogenous tRNA-Derived Fragments Suppress Breast Cancer Progression via YBX1 Displacement](https://www.cell.com/action/showPdf?pii=S0092-8674(15)00318-9)
+:::
+::: {.pub-list-meta}
+Goodarzi H, Liu X, Nguyen HC, Zhang S, Fish L, Tavazoie SF · **Cell** · 2015 · 161(4):790-802
+
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(15)00318-9) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4457382/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Mechanosensitive pannexin-1 channels mediate microvascular metastatic cell survival](https://www.nature.com/articles/ncb3194.pdf)
+:::
+::: {.pub-list-meta}
+Furlow PW, Zhang S, Soong TD, …, Elemento O, Tavazoie SF · **Nature cell biology** · 2015 · 17(7):943-52
+
+[PDF](https://www.nature.com/articles/ncb3194.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC5310712/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[HNRNPA2B1 Is a Mediator of m(6)A-Dependent Nuclear RNA Processing Events](https://www.cell.com/action/showPdf?pii=S0092-8674(15)01024-7)
+:::
+::: {.pub-list-meta}
+Alarcon CR, Goodarzi H, Lee H, Liu X, Tavazoie S, Tavazoie SF · **Cell** · 2015 · 162(6):1299-308
+
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(15)01024-7) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4673968/pdf/)
+:::
+:::
+
+### 2014
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Broad-spectrum therapeutic suppression of metastatic melanoma through nuclear hormone receptor activation](https://www.cell.com/action/showPdf?pii=S0092-8674(14)00090-7)
+:::
+::: {.pub-list-meta}
+Pencheva N, Buss CG, Posada J, Merghoub T, Tavazoie SF · **Cell** · 2014 · 156(5):986-1001
+
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(14)00090-7)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Metastasis-suppressor transcript destabilization through TARBP2 binding of mRNA hairpins](https://www.nature.com/articles/nature13466.pdf)
+:::
+::: {.pub-list-meta}
+Goodarzi H, Zhang S, Buss CG, Fish L, Tavazoie S, Tavazoie SF · **Nature** · 2014 · 513(7517):256-60
+
+[PDF](https://www.nature.com/articles/nature13466.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4440807/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[TARBP2 binding structured RNA elements drives metastasis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4612561/pdf/)
+:::
+::: {.pub-list-meta}
+Goodarzi H, Tavazoie SF, Tavazoie S · **Cell cycle (Georgetown, Tex.)** · 2014 · 13(18):2799-800
+
+[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4612561/pdf/)
+:::
+:::
+
+### 2013
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Control of metastatic progression by microRNA regulatory networks](https://www.nature.com/articles/ncb2769.pdf)
+:::
+::: {.pub-list-meta}
+Pencheva N, Tavazoie SF · **Nature cell biology** · 2013 · 15(6):546-54
+
+[PDF](https://www.nature.com/articles/ncb2769.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4678324/pdf/)
+:::
+:::
+
+### 2012
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[microRNA regulation of cancer-endothelial interactions: vesicular microRNAs on the move](https://www.nature.com/articles/emboj.2012.198.pdf)
+:::
+::: {.pub-list-meta}
+Halberg N, Alarcon C, Tavazoie SF · **The EMBO journal** · 2012 · 31(17):3509-10
+
+[PDF](https://www.nature.com/articles/emboj.2012.198.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC3433789/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Convergent multi-miRNA targeting of ApoE drives LRP1/LRP8-dependent melanoma metastasis and angiogenesis](https://www.cell.com/action/showPdf?pii=S0092-8674(12)01289-5)
+:::
+::: {.pub-list-meta}
+Pencheva N, Tran H, Buss C, …, Busam K, Tavazoie SF · **Cell** · 2012 · 151(5):1068-82
+
+[PDF](https://www.cell.com/action/showPdf?pii=S0092-8674(12)01289-5) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC3753115/pdf/)
+:::
+:::
+
+### 2011
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[MicroRNA-335 inhibits tumor reinitiation and is silenced through genetic and epigenetic mechanisms in human breast cancer](https://genesdev.cshlp.org/content/by/doi/10.1101/gad.1974211.full.pdf)
+:::
+::: {.pub-list-meta}
+Png KJ, Yoshida M, Zhang XH, …, Massague J, Tavazoie SF · **Genes & development** · 2011 · 25(3):226-31
+
+[PDF](https://genesdev.cshlp.org/content/by/doi/10.1101/gad.1974211.full.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC3034897/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[A microRNA regulon that mediates endothelial recruitment and metastasis by cancer cells](https://www.nature.com/articles/nature10661.pdf)
+:::
+::: {.pub-list-meta}
+Png KJ, Halberg N, Yoshida M, Tavazoie SF · **Nature** · 2011 · 481(7380):190-4
+
+[PDF](https://www.nature.com/articles/nature10661.pdf)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Breast cancer cells produce tenascin C as a metastatic niche component to colonize the lungs](https://www.nature.com/articles/nm.2379.pdf)
+:::
+::: {.pub-list-meta}
+Oskarsson T, Acharyya S, Zhang XH, …, Tavazoie SF, …, Brogi E, Massague J · **Nature medicine** · 2011 · 17(7):867-74
+
+[PDF](https://www.nature.com/articles/nm.2379.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4020577/pdf/)
+:::
+:::
+
+### 2008
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Endogenous human microRNAs that suppress breast cancer metastasis](https://www.nature.com/articles/nature06487.pdf)
+:::
+::: {.pub-list-meta}
+Tavazoie SF, Alarcon C, Oskarsson T, …, Gerald WL, Massague J · **Nature** · 2008 · 451(7175):147-52
+
+[PDF](https://www.nature.com/articles/nature06487.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC2782491/pdf/)
+:::
+:::
+
+### 2005
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Regulation of neuronal morphology and function by the tumor suppressors Tsc1 and Tsc2](https://www.nature.com/articles/nn1566.pdf)
+:::
+::: {.pub-list-meta}
+Tavazoie SF, Alvarez VA, Ridenour DA, Kwiatkowski DJ, Sabatini BL · **Nature neuroscience** · 2005 · 8(12):1727-34
+
+[PDF](https://www.nature.com/articles/nn1566.pdf)
+:::
+:::
+
+### 2000
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Diverse receptive fields in the lateral geniculate nucleus during thalamocortical development](https://www.nature.com/articles/75786.pdf)
+:::
+::: {.pub-list-meta}
+Tavazoie SF, Reid RC · **Nature neuroscience** · 2000 · 3(6):608-16
+
+[PDF](https://www.nature.com/articles/75786.pdf)
+:::
+:::
+
+### 1999
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Coexistence of widespread clones and large radial clones in early embryonic ferret cortex](https://doi.org/10.1093/cercor/9.6.636)
+:::
+::: {.pub-list-meta}
+Ware ML, Tavazoie SF, Reid CB, Walsh CA · **Cerebral cortex (New York, N.Y. : 1991)** · 1999 · 9(6):636-45
+
+
+:::
+:::
+
+### 1997
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Differential block of nicotinic synapses on B versus C neurones in sympathetic ganglia of frog by alpha-conotoxins MII and ImI](https://www.nature.com/articles/sj.bjp.0700993.pdf)
+:::
+::: {.pub-list-meta}
+Tavazoie SF, Tavazoie MF, McIntosh JM, Olivera BM, Yoshikami D · **British journal of pharmacology** · 1997 · 120(6):995-1000
+
+[PDF](https://www.nature.com/articles/sj.bjp.0700993.pdf) · [PubMed PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC1564559/pdf/)
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[Clonal dispersion and evidence for asymmetric cell division in ferret cortex](https://doi.org/10.1242/dev.124.12.2441)
+:::
+::: {.pub-list-meta}
+Reid CB, Tavazoie SF, Walsh CA · **Development (Cambridge, England)** · 1997 · 124(12):2441-50
+
+
+:::
+:::
+
+::: {.pub-list-entry}
+::: {.pub-list-title}
+[CREB: a major mediator of neuronal neurotrophin responses](https://doi.org/10.1016/s0896-6273(00)80395-5)
+:::
+::: {.pub-list-meta}
+Finkbeiner S, Tavazoie SF, Maloratsky A, Jacobs KM, Harris KM, Greenberg ME · **Neuron** · 1997 · 19(5):1031-47
+
+
+:::
+:::

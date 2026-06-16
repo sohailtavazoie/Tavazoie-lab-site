@@ -1,0 +1,58 @@
+---
+title: "Research"
+pagetitle: "Research — Tavazoie Lab"
+page-layout: full
+toc: true
+toc-location: right
+toc-title: "Themes"
+---
+
+::: {.research-hero}
+::: {.research-hero-text}
+[Research]{.eyebrow}
+
+# What makes a cancer cell metastasize?
+
+Metastasis causes most cancer deaths, yet its molecular and cellular mechanisms remain poorly understood. Our lab integrates genetic, molecular, cellular, organismal, and clinical approaches to discover the regulators of metastatic disease and to translate that biology into therapies. We have advanced two of our discoveries into human clinical trials, identified the first hereditary genetic determinants of metastasis, uncovered tRNA-mediated mechanisms of gene regulation, and revealed an unexpected role for the nervous system in cancer progression.
+:::
+
+::: {.research-hero-figure}
+![](images/research-hero.png){fig-alt="Research overview graphic"}
+:::
+:::
+
+## Metastasis Biology & Genetics {#genetics}
+
+We have identified critical genes that regulate metastasis formation in common cancers and provided the first evidence that hereditary genetics shapes whether a primary tumor becomes metastatic. Our current work uses molecular, genetic, biochemical, pharmacological, imaging, and clinical-association approaches to discover additional heritable factors that drive metastatic progression and to understand their mechanisms of action within the metastatic niche.
+
+::: {.callout-note appearance="minimal"}
+**Selected publications**
+[Pencheva et al., *Cell*, 2012](https://www.cell.com/cell/pdf/S0092-8674(12)01289-5.pdf) · [Goodarzi et al., *Nature*, 2014](https://www.nature.com/articles/nature13466.pdf) · [Ostendorf et al., *Nature Medicine*, 2020](https://www.nature.com/articles/s41591-020-0879-3.pdf) · [Ostendorf et al., *Nature*, 2022](https://www.nature.com/articles/s41586-022-05344-2.pdf) · [Mei et al., *Cell*, 2025](https://www.cell.com/cell/pdf/S0092-8674(24)01326-6.pdf)
+:::
+
+## Metastasis Therapy {#therapeutics}
+
+Our discovery of critical metastasis-regulating genes has revealed new therapeutic paths. We are developing small-molecule and antibody-based therapeutics designed to prevent and eradicate metastatic disease. Two of these programs, advanced through our biotech collaborators, have demonstrated proof-of-concept in advanced-stage and refractory cancers in human clinical trials. We are now building anti-metastatic combination regimens with the goal of achieving curative outcomes.
+
+::: {.callout-note appearance="minimal"}
+**Selected publications**
+[Loo et al., *Cell*, 2015](https://www.cell.com/cell/pdf/S0092-8674(14)01588-8.pdf) · [Pencheva et al., *Cell*, 2014](https://www.cell.com/cell/pdf/S0092-8674(14)00090-7.pdf) · [Tavazoie et al., *Cell*, 2018](https://www.cell.com/cell/pdf/S0092-8674(17)31506-4.pdf) · [Kurth et al., *Science Advances*, 2021](https://www.science.org/doi/pdf/10.1126/sciadv.abi7511)
+:::
+
+## tRNA-Mediated Gene Regulation in Cancer {#trna}
+
+We discovered that specific transfer RNAs are dynamically modulated as cancer cells become metastatic — a surprising finding given the traditional view of tRNAs as static adaptor molecules. These tRNA modulations enable selective enhanced translation of pro-metastatic genes. We have found that such tRNA modulations can occur beyond cancer and can be regulated by dietary amino acids. We are using molecular, genetic, and biochemical approaches to dissect this non-canonical gene regulatory mechanism and to understand how dietary inputs influence tRNA dynamics across multiple diseases.
+
+::: {.callout-note appearance="minimal"}
+**Selected publications**
+[Goodarzi et al., *Cell*, 2016](https://www.cell.com/cell/pdf/S0092-8674(16)30649-3.pdf) · [Goodarzi et al., *Cell*, 2015](https://www.cell.com/cell/pdf/S0092-8674(15)00318-9.pdf) · [Earnest-Noble et al., *Nature Cancer*, 2022](https://www.nature.com/articles/s43018-022-00469-9.pdf) · [Passarelli et al., *Nature Cell Biology*, 2022](https://www.nature.com/articles/s41556-022-00856-5.pdf) · [Hsu et al., *Science Advances*, 2023](https://www.science.org/doi/pdf/10.1126/sciadv.ade9120)
+:::
+
+## Regulation of Cancer Metastasis by the Nervous System {#neuroscience}
+
+We have found that during breast cancer progression, primary tumors become increasingly innervated by sensory neurons. Cancer cells enhance the activity of these neurons, leading to the release of sensory neuropeptides that act back on the cancer cells to promote invasiveness and metastatic growth. Our current work investigates how cancer cells activate sensory neurons, how neuropeptides elicit pro-metastatic gene-expression programs, and how these neuro-cancer interactions evolve across tumor types.
+
+::: {.callout-note appearance="minimal"}
+**Selected publications**
+[Tavora et al., *Nature*, 2020](https://www.nature.com/articles/s41586-020-2774-y.pdf) · [Padmanaban et al., *Nature*, 2024](https://www.nature.com/articles/s41586-024-07767-5.pdf) · [Yamaguchi et al., *Cancer Discovery*, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11611693/pdf/)
+:::
